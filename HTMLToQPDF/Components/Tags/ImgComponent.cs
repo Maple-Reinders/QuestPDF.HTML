@@ -39,12 +39,18 @@ namespace HTMLQuestPDF.Components.Tags
                 imgContainer = imgContainer.MaxWidth(width.Value * 0.75f);
                 imgContainer.Image(img).FitWidth();
             }
-
             // Only apply height if there is no width to avoid tiny sizing issues from aspect ratio calculations
+            // Fit area so it doesn't overlfow horizontally
             else if (height.HasValue)
             {
                 imgContainer = imgContainer.MaxHeight(height.Value * 0.75f);
-                imgContainer.Image(img).FitHeight();
+                imgContainer.Image(img).FitArea();
+            }
+            // Defualt width
+            else
+            {
+                imgContainer = imgContainer.MaxWidth(400);
+                imgContainer.Image(img).FitWidth();
             }
         }
     }
