@@ -19,10 +19,13 @@
     <RepositoryUrl>https://github.com/Maple-Reinders/QuestPDF.HTML</RepositoryUrl>
     <PackageTags>pdf, file, export, generate, generation, tool, create, creation, render, document, format, quest, html, library, converter, open, source, free, standard, core</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <AssemblyVersion>1.6.2</AssemblyVersion>
-    <FileVersion>1.6.2</FileVersion>
-    <Version>1.6.2</Version>
+    <AssemblyVersion>1.6.3</AssemblyVersion>
+    <FileVersion>1.6.3</FileVersion>
+    <Version>1.6.3</Version>
     <PackageReleaseNotes>
+v1.6.3:
+- fix space before an inline tag being trimmed from the first text in a paragraph
+
 v1.6.2:
 - fix images without dimensions not rendering
 - give images without dimensions default max width of 400px
